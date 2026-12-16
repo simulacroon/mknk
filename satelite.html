@@ -1,231 +1,189 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#101416">
-  <meta name="description" content="Satélite B06074 — investigación audiovisual sobre observación, ciudad y memoria colectiva. MK-NK.">
-  <title>Satélite B06074 — MK-NK</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="satelite.css">
-  <script src="satelite.js" defer></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0c1011">
+<meta name="description" content="Satélite B06074 — una investigación audiovisual sobre la ciudad, la imagen y la memoria.">
+<title>Satélite B06074 — MK-NK</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="satelite.css">
+<script src="satelite.js" defer></script>
 </head>
 <body>
-  <div class="presentation" id="presentation">
-    <header class="topbar">
-      <a class="wordmark" href="index.html" aria-label="Regresar a MK-NK">MK-NK <span>↗</span></a>
-      <div class="station"><span class="signal" aria-hidden="true"></span> ESTACIÓN UHF <span class="station-divider">/</span> B06074</div>
-      <div class="top-actions">
-        <button class="text-button" id="fullscreen" type="button" aria-label="Pantalla completa">[ <span>↗</span> ]</button>
-        <button class="text-button" id="index-toggle" type="button" aria-controls="scene-index" aria-expanded="false">Índice <span>+</span></button>
-      </div>
-    </header>
-
-    <main class="stage" id="stage" aria-label="Presentación Satélite B06074">
-      <!-- 01 / APERTURA -->
-      <section class="scene scene-cover is-active" id="inicio" data-title="Satélite B06074" data-preview="ciudad-maquina.webp" aria-labelledby="title-1">
-        <div class="scene-backdrop cover-backdrop" aria-hidden="true"></div>
-        <div class="optical-grid" aria-hidden="true"><span></span><span></span><span></span></div>
-        <div class="scene-inner cover-inner">
-          <div class="cover-top reveal">
-            <span class="micro">MK-NK / Estación UHF</span>
-            <span class="micro">Operación CNIC</span>
-          </div>
-          <div class="cover-main">
-            <div class="reveal">
-              <h1 id="title-1">Satélite<br><span>B06074</span></h1>
-              <p class="cover-subtitle">Observación, archivo y memoria de la ciudad.</p>
-            </div>
-            <div class="cover-note reveal">
-              <span class="micro">Investigación audiovisual</span>
-              <p>¿Quiénes tienen el poder de construir la imagen?</p>
-              <button class="start-button" type="button" data-go="1">Iniciar recorrido <span>→</span></button>
-            </div>
-          </div>
-          <div class="cover-frames reveal" aria-label="Accesos a los referentes visuales">
-            <button type="button" data-go="4"><img src="satelite/img/bogota-1935.webp" alt=""><span>Archivo territorial</span><span>↗</span></button>
-            <button type="button" data-go="5"><img src="satelite/img/manovich.webp" alt=""><span>Imagen / dato</span><span>↗</span></button>
-            <button type="button" data-go="6"><img src="satelite/img/ciudad-maquina.webp" alt=""><span>Visión maquínica</span><span>↗</span></button>
-            <button type="button" data-go="7"><img src="satelite/img/suzhou.webp" alt=""><span>Memoria subjetiva</span><span>↗</span></button>
-          </div>
-        </div>
-        <p class="image-credit">Fotograma de <i>Where the City Can't See</i> · Liam Young</p>
-      </section>
-
-      <!-- 02 / PREGUNTA DE INVESTIGACIÓN -->
-      <section class="scene scene-thesis" id="observacion" data-title="La Tierra se registra" data-preview="cuerpo-datos.webp" aria-labelledby="title-2" inert>
-        <div class="scene-backdrop thesis-backdrop" aria-hidden="true"></div>
-        <div class="scene-inner statement-inner">
-          <div class="micro reveal">Observación / Registro / Procesamiento</div>
-          <h2 id="title-2" class="reveal statement">La Tierra se<br>registra <em>a sí misma.</em></h2>
-          <div class="statement-bottom reveal">
-            <p>Las tecnologías de observación, registro y procesamiento de datos construyen nuestra concepción del planeta. No solo lo representan: intervienen en nuestra manera de percibirlo.</p>
-            <p class="secondary">La Tierra se registra constantemente. Sus métodos de observación superan nuestra capacidad humana de percepción.</p>
-          </div>
-        </div>
-        <p class="image-credit">Fotograma de <i>Where the City Can't See</i> · Liam Young</p>
-      </section>
-
-      <!-- 03 / INFRAESTRUCTURA DE OBSERVACIÓN -->
-      <section class="scene scene-network" id="ojo-distribuido" data-title="La cámara como infraestructura" data-preview="network" aria-labelledby="title-3" inert>
-        <div class="scene-inner network-layout">
-          <div class="network-copy reveal">
-            <div class="micro">Infraestructura de observación</div>
-            <h2 id="title-3">Una cámara<br><em>distribuida.</em></h2>
-            <p>La cámara deja de ser un aparato individual y se convierte en una infraestructura extendida por el planeta.</p>
-            <p class="network-description" id="network-description" aria-live="polite">Selecciona los dispositivos para explorar distintas formas de registro.</p>
-          </div>
-          <div class="network-graphic reveal" aria-label="Red de dispositivos de observación">
-            <div class="network-orbits" aria-hidden="true"><i></i><i></i><i></i></div>
-            <div class="network-core"><span>TIERRA</span><strong>CNIC</strong><small>ARCHIVO</small></div>
-            <div class="network-spoke s1" aria-hidden="true"></div><div class="network-spoke s2" aria-hidden="true"></div><div class="network-spoke s3" aria-hidden="true"></div>
-            <button class="network-node n1" type="button" data-device="satélites" aria-pressed="false">Satélites</button>
-            <button class="network-node n2" type="button" data-device="radares" aria-pressed="false">Radares</button>
-            <button class="network-node n3" type="button" data-device="gps" aria-pressed="false">GPS</button>
-            <button class="network-node n4" type="button" data-device="estaciones" aria-pressed="false">Estaciones</button>
-            <button class="network-node n5" type="button" data-device="archivos" aria-pressed="false">Archivos</button>
-            <button class="network-node n6" type="button" data-device="cámaras" aria-pressed="false">Cámaras</button>
-          </div>
-        </div>
-      </section>
-
-      <!-- 04 / OPERACIONES CINEMATOGRÁFICAS -->
-      <section class="scene scene-operations" id="operaciones" data-title="Operaciones cinematográficas" data-preview="operations" aria-labelledby="title-4" inert>
-        <div class="scene-inner operations-inner">
-          <header class="scene-heading reveal"><div class="micro">Operación CNIC</div><h2 id="title-4">Operaciones <em>cinematográficas.</em></h2></header>
-          <div class="operation-grid reveal">
-            <article class="operation">
-              <div class="op-visual forecast" aria-hidden="true"><div class="forecast-grid"></div><div class="forecast-path"></div><i></i><i></i><i></i><i></i><span>Pasado</span><span>Futuro</span></div>
-              <h3>Forecaster</h3>
-              <p>Utiliza datos del pasado y del presente para construir posibles futuros.</p>
-            </article>
-            <article class="operation">
-              <div class="op-visual distributed" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><b></b></div>
-              <h3>Ojo distribuido</h3>
-              <p>Una mirada que no pertenece a un único cuerpo: múltiples dispositivos, territorios y tecnologías de percepción.</p>
-            </article>
-            <article class="operation">
-              <div class="op-visual stitcher" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
-              <h3>Stitcher</h3>
-              <p>Reúne fragmentos de información para construir una imagen continua.</p>
-            </article>
-          </div>
-          <p class="scene-note reveal">Tres maneras de construir una imagen a partir de datos dispersos.</p>
-        </div>
-      </section>
-
-      <!-- 05 / ARCHIVO TERRITORIAL -->
-      <section class="scene scene-archive" id="archivo-territorial" data-title="Bogotá: un vuelo al pasado" data-preview="bogota-1935.webp" aria-labelledby="title-5" inert>
-        <div class="scene-inner archive-layout">
-          <div class="archive-copy reveal">
-            <div class="micro">Referente / Archivo territorial</div>
-            <h2 id="title-5">Bogotá:<br><em>un vuelo<br>al pasado.</em></h2>
-            <p>La fotografía aérea permite leer la ciudad como un archivo: una imagen compuesta por fragmentos de territorio, tiempos y perspectivas.</p>
-            <div class="archive-thumbs" role="group" aria-label="Fotografías del archivo">
-              <button type="button" class="is-selected" data-photo="bogota-1935.webp" data-caption="1935 · Composición de fotografías aéreas" aria-pressed="true"><img src="satelite/img/bogota-1935.webp" alt="Composición circular de fotografías de 1935"></button>
-              <button type="button" data-photo="bogota-chapinero.webp" data-caption="Chapinero · Fotografía aérea" aria-pressed="false"><img src="satelite/img/bogota-chapinero.webp" alt="Fotografía aérea de Chapinero"></button>
-              <button type="button" data-photo="bogota-teusaquillo.webp" data-caption="Barrio Teusaquillo · Fotografía aérea" aria-pressed="false"><img src="satelite/img/bogota-teusaquillo.webp" alt="Fotografía aérea de Teusaquillo"></button>
-            </div>
-          </div>
-          <figure class="archive-figure reveal">
-            <button class="archive-image media-zoom" id="archive-zoom" type="button" aria-label="Ampliar fotografía del archivo">
-              <img id="archive-photo" src="satelite/img/bogota-1935.webp" alt="Composición de fotografías aéreas de 1935">
-              <span class="expand-mark">↗</span>
-            </button>
-            <figcaption id="archive-caption">1935 · Composición de fotografías aéreas</figcaption>
-            <span class="micro subdued">Fuente: <i>Bogotá, un vuelo al pasado</i>. Fotografías del libro aportadas al proyecto.</span>
-          </figure>
-        </div>
-      </section>
-
-      <!-- 06 / IMAGEN Y DATOS -->
-      <section class="scene scene-data" id="imagen-dato" data-title="La imagen como dato" data-preview="manovich.webp" aria-labelledby="title-6" inert>
-        <div class="scene-inner data-layout">
-          <div class="data-copy reveal">
-            <div class="micro">Referente / Lev Manovich</div>
-            <h2 id="title-6">La imagen<br><em>como dato.</em></h2>
-            <p>Una imagen puede leerse individualmente o como parte de un conjunto. La acumulación y organización de fragmentos visuales permite observar patrones culturales que una única fotografía no revela.</p>
-            <p class="question">¿Quién decide cómo se organiza este archivo?</p>
-          </div>
-          <figure class="data-figure reveal">
-            <button type="button" class="media-zoom data-image" data-zoom="manovich.webp" data-zoom-title="Instagram and Contemporary Image — Lev Manovich" aria-label="Ampliar mosaico de imágenes">
-              <img src="satelite/img/manovich.webp" alt="Mosaico de imágenes individuales agrupadas por patrones visuales">
-              <span class="expand-mark">↗</span>
-            </button>
-            <figcaption><i>Instagram and Contemporary Image</i> — Lev Manovich</figcaption>
-          </figure>
-        </div>
-      </section>
-
-      <!-- 07 / VISIÓN MAQUÍNICA -->
-      <section class="scene scene-film" id="vision-maquinica" data-title="La ciudad que la máquina ve" data-preview="ciudad-maquina.webp" aria-labelledby="title-7" inert>
-        <div class="scene-backdrop machine-backdrop" aria-hidden="true"></div>
-        <div class="scene-inner film-layout">
-          <div class="film-copy reveal">
-            <div class="micro">Referente cinematográfico / Visión maquínica</div>
-            <h2 id="title-7">¿Quién construye<br><em>la imagen?</em></h2>
-            <p>La ciudad se transforma cuando deja de ser registrada exclusivamente por ojos humanos. La imagen no solo muestra una realidad: interviene en ella.</p>
-            <p class="secondary">¿Qué queda fuera de los sistemas de observación?</p>
-          </div>
-          <figure class="film-figure reveal">
-            <div class="video-frame"><video controls playsinline muted preload="metadata" poster="satelite/img/ciudad-maquina.webp"><source src="satelite/video/where-the-city-cant-see.mp4" type="video/mp4">Tu navegador no admite vídeo HTML5.</video></div>
-            <figcaption><span><i>Where the City Can't See</i> — Liam Young</span><button type="button" class="sound-toggle" aria-pressed="false">Activar sonido <span>↗</span></button></figcaption>
-          </figure>
-        </div>
-      </section>
-
-      <!-- 08 / CUERPO Y MEMORIA -->
-      <section class="scene scene-film scene-body" id="cuerpo-memoria" data-title="El cuerpo como archivo" data-preview="suzhou-cuerpo.webp" aria-labelledby="title-8" inert>
-        <div class="scene-backdrop river-backdrop" aria-hidden="true"></div>
-        <div class="scene-inner film-layout">
-          <div class="film-copy reveal">
-            <div class="micro">Referente cinematográfico / Memoria subjetiva</div>
-            <h2 id="title-8">El cuerpo<br><em>como archivo.</em></h2>
-            <p>Cada cuerpo es un dispositivo de registro, almacenamiento y transmisión cultural: un archivo activo de percepciones individuales, experiencias y recuerdos.</p>
-            <p class="secondary">Ante la destrucción incesante de prácticas, arquitecturas y espacios, construir una ciudad a través de los recuerdos.</p>
-          </div>
-          <figure class="film-figure reveal">
-            <div class="video-frame"><video controls playsinline muted preload="metadata" poster="satelite/img/suzhou.webp"><source src="satelite/video/suzhou-river.mp4" type="video/mp4">Tu navegador no admite vídeo HTML5.</video></div>
-            <figcaption><span><i>Suzhou River</i> (2000) — Lou Ye</span><button type="button" class="sound-toggle" aria-pressed="false">Activar sonido <span>↗</span></button></figcaption>
-          </figure>
-        </div>
-      </section>
-
-      <!-- 09 / PREGUNTA FINAL -->
-      <section class="scene scene-ending" id="memoria-colectiva" data-title="Memoria colectiva" data-preview="suzhou.webp" aria-labelledby="title-9" inert>
-        <div class="scene-backdrop ending-backdrop" aria-hidden="true"></div>
-        <div class="scene-inner ending-inner">
-          <div class="micro reveal">Satélite B06074 / Pregunta abierta</div>
-          <p class="reveal ending-prelude">¿Qué sucede con lo que no se registra por un dispositivo?</p>
-          <h2 id="title-9" class="reveal">¿Es posible construir una <em>memoria colectiva</em> sin una mirada centralizada?</h2>
-          <div class="end-actions reveal"><button class="start-button" type="button" data-go="0">Volver al inicio <span>↶</span></button><a href="index.html">MK-NK ↗</a></div>
-        </div>
-        <p class="image-credit">Fotograma de <i>Suzhou River</i> · Lou Ye</p>
-      </section>
-    </main>
-
-    <footer class="navigation" aria-label="Navegación de la presentación">
-      <div class="nav-meta"><div><span id="scene-count">01 / 09</span><span id="current-title">Satélite B06074</span></div><p>Scroll / ← →</p></div>
-      <div class="nav-row">
-        <button class="step-button" id="previous" type="button" aria-label="Escena anterior" disabled>←</button>
-        <div class="filmstrip" id="filmstrip" aria-label="Seleccionar escena"></div>
-        <button class="step-button" id="next" type="button" aria-label="Escena siguiente">→</button>
-      </div>
-      <div class="progress-track" aria-hidden="true"><span id="progress"></span></div>
-    </footer>
+<header class="topbar">
+  <a class="brand" href="index.html">MK-NK <span>↗</span></a>
+  <a class="site-title" href="#inicio">Satélite / B06074</a>
+  <div class="header-controls">
+    <button type="button" id="sound" aria-pressed="false" aria-label="Activar sonido"><span class="sound-icon" aria-hidden="true"><i></i><i></i><i></i></span><span id="sound-label">Sonido off</span></button>
+    <button type="button" id="open-index" aria-expanded="false" aria-controls="index-panel">Índice <span>+</span></button>
   </div>
+</header>
+<div class="page-progress" aria-hidden="true"><i></i></div>
+<aside class="section-indicator" aria-label="Capítulo actual"><span id="current-number">01</span><span class="indicator-line"></span><span id="current-name">Prólogo</span></aside>
 
-  <dialog class="index-panel" id="scene-index" aria-labelledby="index-title">
-    <div class="index-head"><h2 id="index-title">Índice</h2><button id="index-close" class="text-button" type="button" aria-label="Cerrar índice">Cerrar ×</button></div>
-    <nav id="index-list" aria-label="Capítulos"></nav>
-  </dialog>
+<main>
+  <!-- PRÓLOGO: el film comienza antes que el texto. -->
+  <section id="inicio" class="chapter hero" data-chapter="Prólogo" aria-labelledby="hero-title">
+    <div class="hero-pin">
+      <div class="hero-media">
+        <video class="ambient-video" autoplay loop muted playsinline preload="auto" poster="satelite/img/suzhou.webp" data-film="Suzhou River" src="satelite/video/suzhou-river.mp4"></video>
+        <div class="hero-shade"></div>
+      </div>
+      <div class="hero-title-wrap">
+        <div class="hero-kicker"><span>Estación UHF</span><span>Operación CNIC</span></div>
+        <h1 id="hero-title"><span class="title-mask"><span>Satélite</span></span><span class="title-mask code-mask"><span>B06074</span></span></h1>
+        <p class="hero-subtitle">Un archivo en movimiento.</p>
+      </div>
+      <div class="hero-exit">
+        <p>La ciudad no es únicamente lo que vemos.</p>
+        <span>También es lo que recordamos.</span>
+      </div>
+      <div class="hero-bottom">
+        <span class="film-source"><i>Suzhou River</i> (2000) · Lou Ye</span>
+        <div class="hero-actions"><button type="button" class="film-pause" data-film-toggle aria-label="Pausar video">Pausa <span>Ⅱ</span></button><a class="scroll-link" href="#cuerpo">Desplazar <span>↓</span></a></div>
+      </div>
+    </div>
+  </section>
 
-  <dialog class="lightbox" id="lightbox" aria-labelledby="lightbox-title">
-    <div class="lightbox-head"><p id="lightbox-title"></p><button id="lightbox-close" class="text-button" type="button" aria-label="Cerrar fotografía">Cerrar ×</button></div>
-    <img id="lightbox-image" alt="">
-  </dialog>
-  <noscript><p class="no-script">Activa JavaScript para navegar entre las escenas.</p></noscript>
+  <!-- I: Desde la memoria vivida. -->
+  <section class="chapter intro" id="cuerpo" data-chapter="El cuerpo / archivo" aria-labelledby="body-title">
+    <div class="editorial-top"><span>01 — Cuerpo y memoria</span><span>Percepción subjetiva</span></div>
+    <div class="intro-copy">
+      <p class="eyebrow reveal">Experiencia corporal = datos</p>
+      <h2 class="big-title reveal" id="body-title">El cuerpo<br>como <em>archivo.</em></h2>
+      <p class="lead reveal">Cada cuerpo es un dispositivo de registro, almacenamiento y transmisión cultural. Un archivo activo en el que participan las personas y sus percepciones individuales.</p>
+    </div>
+    <div class="river-montage">
+      <figure class="river-wide image-reveal"><img src="satelite/img/suzhou.webp" alt="Embarcación y arquitectura a orillas del río de Shanghái" loading="eager"><figcaption>01 / El territorio</figcaption></figure>
+      <figure class="river-close image-reveal"><img src="satelite/img/suzhou-cuerpo.webp" alt="Un cuerpo recorre el paisaje urbano" loading="eager"><figcaption>02 / El cuerpo</figcaption></figure>
+      <div class="river-note reveal"><p>Ante la destrucción de prácticas, arquitecturas y espacios, construir una ciudad a través de los recuerdos.</p><span>Referencia: <i>Suzhou River</i>, Lou Ye</span></div>
+    </div>
+  </section>
+
+  <section class="interlude" aria-label="Pregunta de investigación">
+    <p class="reveal">¿Qué sucede con<br>lo que <em>no se registra</em><br>por un dispositivo?</p>
+  </section>
+
+  <!-- II: la imagen aérea se compone durante el scroll. -->
+  <section class="chapter archive" id="archivo-territorial" data-chapter="Archivo territorial" aria-labelledby="archive-title">
+    <div class="archive-heading">
+      <div class="editorial-top reveal"><span>02 — Archivo territorial</span><span>Fotografía aérea / Bogotá</span></div>
+      <h2 id="archive-title" class="big-title reveal">Un vuelo<br><em>al pasado.</em></h2>
+      <p class="lead reveal">La ciudad puede leerse como un archivo de tiempos, territorios y perspectivas. La fotografía aérea reúne fragmentos para construir una imagen continua.</p>
+    </div>
+    <div class="archive-sequence" id="archive-sequence">
+      <div class="archive-pin">
+        <div class="archive-meta"><span id="archive-number">01 / 03</span><span id="archive-caption">1935 — Composición de fotografías aéreas</span><button class="expand" id="archive-expand" type="button" aria-label="Ampliar fotografía">↗</button></div>
+        <div class="archive-frames" id="archive-frames">
+          <figure class="archive-frame" data-caption="1935 — Composición de fotografías aéreas"><img src="satelite/img/bogota-1935.webp" alt="Página de libro con composición circular de fotografías aéreas de Bogotá de 1935"><figcaption>1935 — Composición de fotografías aéreas</figcaption></figure>
+          <figure class="archive-frame" data-caption="Chapinero — Fotografía aérea"><img src="satelite/img/bogota-chapinero.webp" alt="Página del libro con una fotografía aérea de Chapinero"><figcaption>Chapinero — Fotografía aérea</figcaption></figure>
+          <figure class="archive-frame" data-caption="Teusaquillo — Fotografía aérea"><img src="satelite/img/bogota-teusaquillo.webp" alt="Página de libro con una fotografía aérea del barrio Teusaquillo"><figcaption>Teusaquillo — Fotografía aérea</figcaption></figure>
+        </div>
+        <div class="archive-controls">
+          <span>Fuente: <i>Bogotá, un vuelo al pasado</i></span>
+          <div class="archive-thumbs" aria-label="Elegir fotografía">
+            <button data-archive="0" type="button" aria-label="Ver 1935" aria-current="true"><img src="satelite/img/bogota-1935.webp" alt=""></button>
+            <button data-archive="1" type="button" aria-label="Ver Chapinero"><img src="satelite/img/bogota-chapinero.webp" alt=""></button>
+            <button data-archive="2" type="button" aria-label="Ver Teusaquillo"><img src="satelite/img/bogota-teusaquillo.webp" alt=""></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- III: una imagen se transforma en miles de imágenes. -->
+  <section class="chapter data-chapter" id="imagen-dato" data-chapter="Imagen / dato" aria-labelledby="data-title">
+    <div class="data-pin">
+      <div class="data-picture"><img src="satelite/img/manovich.webp" alt="Visualización compuesta por miles de fotografías de Instagram, organizada por características visuales"></div>
+      <div class="data-shade"></div>
+      <div class="data-head"><span>03 — Imagen / dato</span><button type="button" class="expand" data-zoom="satelite/img/manovich.webp" data-zoom-caption="Instagram and Contemporary Image — Lev Manovich" aria-label="Ampliar mosaico">↗</button></div>
+      <div class="data-copy">
+        <h2 id="data-title">¿Quién tiene<br>el poder de<br><em>construir</em> la imagen?</h2>
+        <p>La acumulación de imágenes y su organización producen nuevas formas de observar la cultura. No solo importa qué se registra, sino cómo se organiza y quién construye el archivo.</p>
+      </div>
+      <div class="data-credit"><i>Instagram and Contemporary Image</i> — Lev Manovich</div>
+    </div>
+  </section>
+
+  <!-- IV: visión maquínica. -->
+  <section class="chapter machine" id="observacion" data-chapter="Visión maquínica" aria-labelledby="machine-title">
+    <div class="machine-pin">
+      <video class="ambient-video" loop muted playsinline preload="metadata" poster="satelite/img/ciudad-maquina.webp" data-film="Where the City Can't See" src="satelite/video/where-the-city-cant-see.mp4"></video>
+      <div class="machine-shade"></div>
+      <div class="machine-content">
+        <p class="eyebrow">04 — Observación / Registro / Procesamiento</p>
+        <h2 id="machine-title">La Tierra<br>se registra<br><em>a sí misma.</em></h2>
+        <p>Las tecnologías de registro y procesamiento de datos construyen nuestra concepción del planeta. No solo lo representan: intervienen en nuestra manera de percibirlo.</p>
+      </div>
+      <div class="machine-bottom"><span><i>Where the City Can't See</i> · Liam Young</span><button type="button" class="film-pause" data-film-toggle aria-label="Pausar video">Pausa <span>Ⅱ</span></button></div>
+    </div>
+  </section>
+
+  <!-- V: pasar de un aparato a una infraestructura planetaria. -->
+  <section class="chapter network" id="ojo-distribuido" data-chapter="Ojo distribuido" aria-labelledby="network-title">
+    <div class="editorial-top"><span>05 — Infraestructura de observación</span><span>Estación UHF</span></div>
+    <div class="network-layout">
+      <div class="network-text">
+        <h2 id="network-title" class="big-title reveal">Una cámara<br><em>distribuida.</em></h2>
+        <p class="lead reveal">La cámara deja de ser un aparato individual. Se convierte en una infraestructura extendida por el planeta. Sus modos de registro superan nuestra capacidad humana de percepción.</p>
+        <p id="network-description" class="network-description" aria-live="polite">Selecciona un dispositivo.</p>
+      </div>
+      <div class="network-graphic image-reveal" aria-label="Red interactiva de observación">
+        <div class="orbit-ring r1"></div><div class="orbit-ring r2"></div><div class="orbit-ring r3"></div>
+        <div class="spoke s1"></div><div class="spoke s2"></div><div class="spoke s3"></div>
+        <div class="network-core"><span>TIERRA</span><strong>CNIC</strong><span>ARCHIVO</span></div>
+        <button class="network-node n1" data-device="satélites" aria-pressed="false">Satélites</button><button class="network-node n2" data-device="radares" aria-pressed="false">Radares</button><button class="network-node n3" data-device="gps" aria-pressed="false">GPS</button><button class="network-node n4" data-device="estaciones" aria-pressed="false">Estaciones</button><button class="network-node n5" data-device="archivos" aria-pressed="false">Archivos</button><button class="network-node n6" data-device="cámaras" aria-pressed="false">Cámaras</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- VI: las tres operaciones son secuencias gráficas, no tarjetas. -->
+  <section class="chapter operations" id="operaciones" data-chapter="Operaciones" aria-labelledby="operations-title">
+    <div class="editorial-top"><span>06 — Operación CNIC</span><span>Cinematografía expandida</span></div>
+    <h2 id="operations-title" class="big-title reveal">Tres operaciones<br><em>cinematográficas.</em></h2>
+    <article class="operation">
+      <div class="operation-copy reveal"><span>01 / Tiempo</span><h3>Forecaster</h3><p>Datos del pasado y del presente para construir posibles futuros.</p></div>
+      <div class="op-visual forecast image-reveal" aria-hidden="true"><div class="forecast-grid"></div><div class="forecast-path"></div><span>Pasado</span><span>Futuro</span></div>
+    </article>
+    <article class="operation">
+      <div class="operation-copy reveal"><span>02 / Percepción</span><h3>Ojo distribuido</h3><p>Una mirada que no pertenece a un único cuerpo: múltiples dispositivos, territorios y tecnologías de percepción.</p></div>
+      <div class="op-visual distributed image-reveal" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><b></b></div>
+    </article>
+    <article class="operation">
+      <div class="operation-copy reveal"><span>03 / Montaje</span><h3>Stitcher</h3><p>Reúne fragmentos de información para construir una imagen continua.</p></div>
+      <div class="op-visual stitcher image-reveal" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    </article>
+  </section>
+
+  <!-- EPÍLOGO: volver a la imagen de ciudad y cuerpo. -->
+  <section id="memoria-colectiva" class="chapter ending" data-chapter="Memoria colectiva" aria-labelledby="ending-title">
+    <div class="ending-media"><img src="satelite/img/suzhou-cuerpo.webp" alt=""></div>
+    <div class="ending-copy">
+      <p class="eyebrow reveal">Satélite B06074</p>
+      <h2 id="ending-title" class="reveal">¿Es posible construir una <em>memoria colectiva</em> sin una mirada centralizada?</h2>
+      <div class="end-links reveal"><a href="#inicio">Volver al inicio ↑</a><a href="index.html">MK-NK ↗</a></div>
+    </div>
+    <p class="ending-credit"><i>Suzhou River</i> · Lou Ye</p>
+  </section>
+</main>
+<footer class="credits"><span>Satélite B06074 — MK-NK</span><span>Referentes audiovisuales y archivo · 2026</span><a href="#inicio">↑</a></footer>
+
+<dialog id="index-panel" class="index-panel">
+  <div class="dialog-top"><h2>Índice</h2><button id="close-index" type="button">Cerrar ×</button></div>
+  <nav aria-label="Capítulos de la presentación">
+    <a href="#inicio"><span>00</span> Prólogo <span>↗</span></a>
+    <a href="#cuerpo"><span>01</span> Cuerpo y memoria <span>↗</span></a>
+    <a href="#archivo-territorial"><span>02</span> Archivo territorial <span>↗</span></a>
+    <a href="#imagen-dato"><span>03</span> Imagen / dato <span>↗</span></a>
+    <a href="#observacion"><span>04</span> Visión maquínica <span>↗</span></a>
+    <a href="#ojo-distribuido"><span>05</span> Ojo distribuido <span>↗</span></a>
+    <a href="#operaciones"><span>06</span> Operaciones <span>↗</span></a>
+    <a href="#memoria-colectiva"><span>07</span> Memoria colectiva <span>↗</span></a>
+  </nav>
+</dialog>
+<dialog id="lightbox" class="lightbox"><div class="dialog-top"><p id="zoom-caption"></p><button id="close-lightbox" type="button">Cerrar ×</button></div><img id="zoom-image" alt=""></dialog>
 </body>
 </html>
